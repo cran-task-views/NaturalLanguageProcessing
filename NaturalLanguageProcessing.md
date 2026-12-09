@@ -111,6 +111,10 @@ book by Fridolin Wild (2016): Learning Analytics in R, Springer.
     reading direction (e.g., left to right and right to left), and text
     boundary analysis (for tokenizing on different aggregation levels or
     to identify suitable line wrapping locations).
+-   `r pkg("ftfy")` repairs mojibake (text that was decoded with the
+    wrong encoding) and related Unicode damage in character vectors. It
+    is a port of the Python library of the same name and is useful as a
+    first cleaning step before tokenization.
 -   `r pkg("stringdist")` implements an approximate string
     matching version of R's native 'match' function. It can calculate
     various string distances based on edits (Damerau-Levenshtein,
